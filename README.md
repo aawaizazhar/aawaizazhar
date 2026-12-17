@@ -134,8 +134,8 @@ A useful website can be the start of a better process, not just the end of a pag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aawaizazhar&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F3F1EB&title_color=202426&text_color=687174&icon_color=8C6840&rank_icon=github">
-    <img src="https://github-readme-stats.vercel.app/api?username=aawaizazhar&show_icons=true&include_all_commits=true&hide_border=true&bg_color=090C10&title_color=ECEAE4&text_color=9CA3A7&icon_color=C7A77B&rank_icon=github" height="165" alt="GitHub overview statistics">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aawaizazhar&show_icons=true&hide_border=true&bg_color=F3F1EB&title_color=202426&text_color=687174&icon_color=8C6840&rank_icon=github">
+    <img src="https://github-readme-stats.vercel.app/api?username=aawaizazhar&show_icons=true&hide_border=true&bg_color=090C10&title_color=ECEAE4&text_color=9CA3A7&icon_color=C7A77B&rank_icon=github" height="165" alt="GitHub overview statistics">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aawaizazhar&layout=compact&langs_count=6&hide_border=true&bg_color=F3F1EB&title_color=202426&text_color=687174">
