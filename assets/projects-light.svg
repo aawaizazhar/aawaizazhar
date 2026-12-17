@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="524" viewBox="0 0 1200 524" role="img" aria-labelledby="title desc">
+<title id="title">Selected web development projects by Aawaiz Azhar</title><desc id="desc">Four portfolio builds: Peak Physio, Summit Roofing, KANT Møbelfabrik and THE HIDDEN GYM.</desc>
+<defs><style>
+.project{opacity:1;animation:enter .7s cubic-bezier(.2,.8,.2,1) forwards}
+.p0{animation-delay:.08s}.p1{animation-delay:.2s}.p2{animation-delay:.32s}.p3{animation-delay:.44s}
+.dot{animation:glow 2.8s ease-in-out infinite}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glow{0%,100%{opacity:.35}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.project{animation:none;opacity:1}.dot{animation:none}}
+</style></defs>
+<rect width="1200" height="524" rx="16" fill="#F3F1EB"/>
+<g class="project p0">
+<rect x="22" y="22" width="564" height="224" rx="12" fill="#EAE7DF" stroke="#D6D1C7"/>
+<path d="M44 46H564" stroke="#D6D1C7"/>
+<text x="44" y="39" fill="#557B75" font-family="monospace" font-size="9" letter-spacing="1.4">01 / CLINIC EXPERIENCE</text>
+<g transform="translate(496 82)"><rect x="0" y="0" width="58" height="58" rx="10" fill="#557B75" fill-opacity=".10" stroke="#557B75" stroke-opacity=".55"/><text x="29" y="39" fill="#557B75" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="650" text-anchor="middle">P</text></g>
+<text x="44" y="113" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="27" font-weight="650" letter-spacing="-.8">PEAK PHYSIO</text>
+<text x="44" y="146" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="15">Patient-first clinic website</text>
+<path d="M44 180H564" stroke="#D6D1C7"/>
+<text x="44" y="209" fill="#687174" font-family="monospace" font-size="10">UX · CRO · SEO · booking</text>
+<circle cx="549" cy="209" r="3" fill="#557B75" class="dot"/>
+</g><g class="project p1">
+<rect x="614" y="22" width="564" height="224" rx="12" fill="#EAE7DF" stroke="#D6D1C7"/>
+<path d="M636 46H1156" stroke="#D6D1C7"/>
+<text x="636" y="39" fill="#8C6840" font-family="monospace" font-size="9" letter-spacing="1.4">02 / LOCAL SERVICES</text>
+<g transform="translate(1088 82)"><rect x="0" y="0" width="58" height="58" rx="10" fill="#8C6840" fill-opacity=".10" stroke="#8C6840" stroke-opacity=".55"/><text x="29" y="39" fill="#8C6840" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="650" text-anchor="middle">S</text></g>
+<text x="636" y="113" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="27" font-weight="650" letter-spacing="-.8">SUMMIT ROOFING CO.</text>
+<text x="636" y="146" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="15">The Roof Report</text>
+<path d="M636 180H1156" stroke="#D6D1C7"/>
+<text x="636" y="209" fill="#687174" font-family="monospace" font-size="10">Next.js · conversion paths · SEO</text>
+<circle cx="1141" cy="209" r="3" fill="#8C6840" class="dot"/>
+</g><g class="project p2">
+<rect x="22" y="276" width="564" height="224" rx="12" fill="#EAE7DF" stroke="#D6D1C7"/>
+<path d="M44 300H564" stroke="#D6D1C7"/>
+<text x="44" y="293" fill="#5C7890" font-family="monospace" font-size="9" letter-spacing="1.4">03 / EDITORIAL COMMERCE</text>
+<g transform="translate(496 336)"><rect x="0" y="0" width="58" height="58" rx="10" fill="#5C7890" fill-opacity=".10" stroke="#5C7890" stroke-opacity=".55"/><text x="29" y="39" fill="#5C7890" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="650" text-anchor="middle">K</text></g>
+<text x="44" y="367" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="27" font-weight="650" letter-spacing="-.8">KANT MØBELFABRIK</text>
+<text x="44" y="400" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="15">Catalogue Nº 07</text>
+<path d="M44 434H564" stroke="#D6D1C7"/>
+<text x="44" y="463" fill="#687174" font-family="monospace" font-size="10">Next.js 15 · TypeScript · Tailwind</text>
+<circle cx="549" cy="463" r="3" fill="#5C7890" class="dot"/>
+</g><g class="project p3">
+<rect x="614" y="276" width="564" height="224" rx="12" fill="#EAE7DF" stroke="#D6D1C7"/>
+<path d="M636 300H1156" stroke="#D6D1C7"/>
+<text x="636" y="293" fill="#9D5C4A" font-family="monospace" font-size="9" letter-spacing="1.4">04 / FITNESS EXPERIENCE</text>
+<g transform="translate(1088 336)"><rect x="0" y="0" width="58" height="58" rx="10" fill="#9D5C4A" fill-opacity=".10" stroke="#9D5C4A" stroke-opacity=".55"/><text x="29" y="39" fill="#9D5C4A" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="650" text-anchor="middle">H</text></g>
+<text x="636" y="367" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="27" font-weight="650" letter-spacing="-.8">THE HIDDEN GYM</text>
+<text x="636" y="400" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="15">An editorial gym experience</text>
+<path d="M636 434H1156" stroke="#D6D1C7"/>
+<text x="636" y="463" fill="#687174" font-family="monospace" font-size="10">Next.js · class timetable · planner</text>
+<circle cx="1141" cy="463" r="3" fill="#9D5C4A" class="dot"/>
+</g>
+</svg>

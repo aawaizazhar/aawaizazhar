@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">A practical lead workflow</title><desc id="desc">A visitor moves through a website, lead capture, AI-assisted routing, Airtable pipeline and a booking or follow-up.</desc>
+<defs><style>
+.node{opacity:1;animation:fade .65s ease-out forwards}
+.n0{animation-delay:.1s}.n1{animation-delay:.22s}.n2{animation-delay:.34s}.n3{animation-delay:.46s}.n4{animation-delay:.58s}.n5{animation-delay:.7s}
+.flowline{stroke-dasharray:4 5;animation:dash 2.4s linear infinite}
+@keyframes fade{to{opacity:1}}@keyframes dash{to{stroke-dashoffset:-36}}
+@media(prefers-reduced-motion:reduce){.node{animation:none;opacity:1}.flowline{animation:none}}
+</style></defs>
+<rect width="1200" height="260" rx="16" fill="#F3F1EB"/>
+<text x="23" y="42" fill="#8C6840" font-family="monospace" font-size="10" letter-spacing="2">A TYPICAL LEAD FLOW / FROM FIRST CLICK TO NEXT STEP</text>
+<text x="23" y="66" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="13">The front end earns the enquiry. The workflow makes sure it goes somewhere.</text>
+<g class="node n0"><rect x="22" y="102" width="177" height="112" rx="9" fill="#E9E6DE" stroke="#D0CCC2"/>
+<text x="37" y="125" fill="#687174" font-family="monospace" font-size="10" letter-spacing="1">/01</text>
+<text x="37" y="159" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">VISITOR</text>
+<text x="37" y="183" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="10.5">Arrives with intent</text>
+<circle cx="182" cy="120" r="3" fill="#687174"/></g><path d="M202 158H212" stroke="#8C6840" stroke-width="1.4" stroke-dasharray="3 4" class="flowline f0"/><path d="M207 153l5 5 -5 5" fill="none" stroke="#8C6840" stroke-width="1.2"/><g class="node n1"><rect x="215" y="102" width="177" height="112" rx="9" fill="#E9E6DE" stroke="#D0CCC2"/>
+<text x="230" y="125" fill="#687174" font-family="monospace" font-size="10" letter-spacing="1">/02</text>
+<text x="230" y="159" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">WEBSITE</text>
+<text x="230" y="183" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="10.5">Clear path to action</text>
+<circle cx="375" cy="120" r="3" fill="#687174"/></g><path d="M395 158H405" stroke="#8C6840" stroke-width="1.4" stroke-dasharray="3 4" class="flowline f1"/><path d="M400 153l5 5 -5 5" fill="none" stroke="#8C6840" stroke-width="1.2"/><g class="node n2"><rect x="408" y="102" width="177" height="112" rx="9" fill="#E9E6DE" stroke="#D0CCC2"/>
+<text x="423" y="125" fill="#8C6840" font-family="monospace" font-size="10" letter-spacing="1">/03</text>
+<text x="423" y="159" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">LEAD CAPTURE</text>
+<text x="423" y="183" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="10.5">Form / enquiry</text>
+<circle cx="568" cy="120" r="3" fill="#8C6840"/></g><path d="M588 158H598" stroke="#8C6840" stroke-width="1.4" stroke-dasharray="3 4" class="flowline f2"/><path d="M593 153l5 5 -5 5" fill="none" stroke="#8C6840" stroke-width="1.2"/><g class="node n3"><rect x="601" y="102" width="177" height="112" rx="9" fill="#E9E6DE" stroke="#D0CCC2"/>
+<text x="616" y="125" fill="#8C6840" font-family="monospace" font-size="10" letter-spacing="1">/04</text>
+<text x="616" y="159" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">AI + n8n</text>
+<text x="616" y="183" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="10.5">Qualify &amp; route</text>
+<circle cx="761" cy="120" r="3" fill="#8C6840"/></g><path d="M781 158H791" stroke="#8C6840" stroke-width="1.4" stroke-dasharray="3 4" class="flowline f3"/><path d="M786 153l5 5 -5 5" fill="none" stroke="#8C6840" stroke-width="1.2"/><g class="node n4"><rect x="794" y="102" width="177" height="112" rx="9" fill="#E9E6DE" stroke="#D0CCC2"/>
+<text x="809" y="125" fill="#557B75" font-family="monospace" font-size="10" letter-spacing="1">/05</text>
+<text x="809" y="159" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">AIRTABLE</text>
+<text x="809" y="183" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="10.5">Organised pipeline</text>
+<circle cx="954" cy="120" r="3" fill="#557B75"/></g><path d="M974 158H984" stroke="#8C6840" stroke-width="1.4" stroke-dasharray="3 4" class="flowline f4"/><path d="M979 153l5 5 -5 5" fill="none" stroke="#8C6840" stroke-width="1.2"/><g class="node n5"><rect x="987" y="102" width="177" height="112" rx="9" fill="#E9E6DE" stroke="#D0CCC2"/>
+<text x="1002" y="125" fill="#687174" font-family="monospace" font-size="10" letter-spacing="1">/06</text>
+<text x="1002" y="159" fill="#202426" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">NEXT STEP</text>
+<text x="1002" y="183" fill="#687174" font-family="Inter,system-ui,sans-serif" font-size="10.5">Booking / follow-up</text>
+<circle cx="1147" cy="120" r="3" fill="#687174"/></g>
+<text x="23" y="246" fill="#687174" font-family="monospace" font-size="9" letter-spacing="1">ILLUSTRATIVE SYSTEM MAP · IMPLEMENTATION DEPENDS ON THE BUSINESS</text>
+</svg>
